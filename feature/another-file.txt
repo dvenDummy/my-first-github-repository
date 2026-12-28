@@ -2,3 +2,5 @@ This line was replace in feature-2 branch
 this file modified locally
 
 this line was edited in feature-2 branch
+
+Another modification in the feauture-2 branch
