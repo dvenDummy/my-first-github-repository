@@ -1,2 +1,4 @@
-Just another file created in feature 1 branch inside the github site
+This line was replace in feature-2 branch
 this file modified locally
+
+this line was edited in feature-2 branch
